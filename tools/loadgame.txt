@@ -1,0 +1,24 @@
+advance 360
+press A 4
+advance 480
+press START 4
+advance 55
+press A 4
+advance 60
+press DOWN 4
+advance 12
+shot
+press A 4
+advance 100
+shot
+press A 4
+advance 60
+shot
+press A 4
+advance 90
+shot
+press A 4
+advance 140
+shot
+save 7
+quit

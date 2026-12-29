@@ -1,0 +1,14 @@
+load 8
+advance 120
+shot
+press START 4
+advance 220
+shot
+press A 4
+advance 120
+shot
+press START 4
+advance 160
+shot
+save 9
+quit

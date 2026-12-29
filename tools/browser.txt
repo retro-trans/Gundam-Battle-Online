@@ -1,0 +1,31 @@
+advance 360
+press A 4
+advance 480
+press START 4
+advance 55
+press UP 4
+advance 25
+shot
+press A 4
+advance 180
+shot
+advance 240
+shot
+advance 360
+shot
+trigger L 24
+advance 60
+shot
+advance 10
+press DOWN 4
+advance 16
+press DOWN 4
+advance 20
+shot
+press A 4
+advance 175
+shot
+press RIGHT 6
+advance 26
+shot
+quit

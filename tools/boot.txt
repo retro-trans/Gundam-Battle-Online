@@ -1,0 +1,14 @@
+advance 360
+shot
+read32 0x8c014e3c
+read32 0x8c014e0c
+read32 0x8c0637c3
+save 1
+press A 4
+advance 30
+shot
+advance 150
+shot
+advance 300
+shot
+quit

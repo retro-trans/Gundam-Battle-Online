@@ -1,0 +1,73 @@
+advance 360
+press A 4
+advance 135
+shot
+advance 345
+shot
+press START 4
+advance 55
+shot
+press A 4
+advance 40
+press A 4
+advance 50
+press A 4
+advance 160
+shot
+press A 4
+advance 40
+shot
+read32 0x8c404584
+press A 4
+advance 10
+press LEFT 4
+advance 10
+press DOWN 4
+advance 10
+press DOWN 4
+advance 10
+press A 4
+advance 25
+shot
+press RIGHT 4
+advance 10
+press RIGHT 4
+advance 10
+press RIGHT 4
+advance 10
+press RIGHT 4
+advance 10
+press A 4
+advance 20
+shot
+press A 4
+advance 30
+shot
+press A 4
+advance 20
+press DOWN 4
+advance 10
+press DOWN 4
+advance 10
+press DOWN 4
+advance 10
+press A 4
+advance 20
+shot
+press LEFT 4
+advance 20
+shot
+press A 4
+advance 120
+shot
+press A 4
+advance 60
+shot
+press A 4
+advance 80
+shot
+press A 4
+advance 100
+shot
+save 5
+quit

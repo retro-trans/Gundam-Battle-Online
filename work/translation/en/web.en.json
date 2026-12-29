@@ -1,0 +1,31 @@
+{
+  "MES00": [
+    "Connect to the Internet to visit the",
+    "GUNDAM BATTLE ONLINE website.",
+    "Press L or R to open the menu."
+  ],
+  "MES01": [
+    "Press L and select Home from the menu.",
+    "You will return to the home page",
+    "automatically in 10 seconds."
+  ],
+  "C1": [
+    "News"
+  ],
+  "C2": [
+    "Buy License"
+  ],
+  "C3": [
+    "Survey"
+  ],
+  "C4": [
+    "Rankings"
+  ],
+  "C7": [
+    "Links"
+  ],
+  "clock": [
+    "Local time",
+    "Time online "
+  ]
+}

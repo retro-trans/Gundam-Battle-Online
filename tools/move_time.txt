@@ -1,0 +1,23 @@
+load 1
+advance 15
+press UP 4
+advance 20
+press UP 4
+advance 20
+press UP 4
+advance 20
+shot
+press A 4
+advance 90
+shot
+advance 300
+shot
+trigger R 220
+shot
+trigger L 220
+shot
+press Y 4
+advance 90
+shot
+save 6
+quit

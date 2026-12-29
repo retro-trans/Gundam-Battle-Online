@@ -1,0 +1,15 @@
+load 4
+advance 15
+press A 4
+advance 220
+shot
+press DOWN 4
+advance 20
+press DOWN 4
+advance 20
+press DOWN 4
+advance 20
+press DOWN 4
+advance 20
+shot
+quit

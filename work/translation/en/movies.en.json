@@ -1,0 +1,1028 @@
+{
+  "EPILOGUE_EF": [
+    [
+      0.65,
+      4.3,
+      "The Federation has won the war."
+    ],
+    [
+      5.2,
+      10.5,
+      "But many Zeon holdouts\nstill have their forces intact."
+    ],
+    [
+      11.3,
+      16.6,
+      "The war may be over,\nbut our fight goes on."
+    ]
+  ],
+  "EPILOGUE_ZE": [
+    [
+      0.4,
+      4.1,
+      "January 1, U.C. 0080."
+    ],
+    [
+      4.2,
+      8.2,
+      "Zeon has surrendered."
+    ],
+    [
+      9.1,
+      11.7,
+      "We survived to the very end."
+    ],
+    [
+      11.7,
+      14.7,
+      "After the surrender,\nour unit disbanded."
+    ],
+    [
+      14.9,
+      19.5,
+      "But our struggle to survive\nwas only beginning."
+    ],
+    [
+      20,
+      23.9,
+      "Each of us would face it\nsomewhere different."
+    ]
+  ],
+  "PROLOGUE_EF": [
+    [
+      0.1,
+      2.5,
+      "The mobile suit."
+    ],
+    [
+      2.5,
+      8.3,
+      "Zeon's new weapon had put\nthe Federation on the defensive."
+    ],
+    [
+      9,
+      13.6,
+      "October, U.C. 0079."
+    ],
+    [
+      13.6,
+      17,
+      "To break the stalemate that had\nlasted since the war began,"
+    ],
+    [
+      17,
+      22.9,
+      "the Federation began field trials\nof its own mobile suits."
+    ],
+    [
+      23.8,
+      27.4,
+      "The new units were organized\nas independent task forces."
+    ],
+    [
+      27.4,
+      31.5,
+      "They carried out missions\napart from the main force."
+    ],
+    [
+      31.5,
+      36.6,
+      "Ours was one of those fleets."
+    ]
+  ],
+  "PROLOGUE_ZE": [
+    [
+      0.2,
+      3.3,
+      "Universal Century 0079."
+    ],
+    [
+      3.3,
+      6.4,
+      "Side 3, a group of space colonies,"
+    ],
+    [
+      6.4,
+      9.8,
+      "suddenly declared independence\nfrom the Earth Federation."
+    ],
+    [
+      9.8,
+      12.6,
+      "Calling itself the Principality of Zeon,"
+    ],
+    [
+      12.6,
+      15.3,
+      "it went to war."
+    ],
+    [
+      16.4,
+      21,
+      "Half the human race perished."
+    ],
+    [
+      22,
+      24.6,
+      "The two sides were evenly matched."
+    ],
+    [
+      24.6,
+      26.9,
+      "The war ground to a halt."
+    ],
+    [
+      27.1,
+      30,
+      "Yet fierce skirmishes continued"
+    ],
+    [
+      30,
+      33.2,
+      "on countless fronts."
+    ],
+    [
+      33.7,
+      38.4,
+      "Even the void of space\nwas filled with battle."
+    ],
+    [
+      39,
+      42.3,
+      "Then, in September,"
+    ],
+    [
+      42.3,
+      47.7,
+      "we were formed into a mobile\nstrike fleet based in Zeon."
+    ],
+    [
+      48.2,
+      51,
+      "Our mission was to test"
+    ],
+    [
+      51,
+      55.9,
+      "mobile suit tactics and deployment\nin actual combat in space."
+    ],
+    [
+      56.4,
+      58.6,
+      "Trials under fire..."
+    ],
+    [
+      58.6,
+      63.8,
+      "Battle after battle, it was harder\nthan we had ever imagined."
+    ]
+  ],
+  "BRI_STG1E": [
+    [
+      0.6,
+      5.3,
+      "Here are your first orders."
+    ],
+    [
+      5.3,
+      10.6,
+      "You'll be operating in Earth orbit."
+    ],
+    [
+      11,
+      14.7,
+      "With the success of Operation Odessa,"
+    ],
+    [
+      14.7,
+      17.5,
+      "the enemy's ground forces\nhave lost their foothold."
+    ],
+    [
+      17.5,
+      20.5,
+      "They're trying to escape into space."
+    ],
+    [
+      20.5,
+      25.2,
+      "We can't let them join up\nwith their Space Attack Force."
+    ],
+    [
+      25.2,
+      29.8,
+      "Destroy the enemy fleet\nwithdrawing from Earth."
+    ]
+  ],
+  "BRI_STG1Z": [
+    [
+      0.8,
+      4.8,
+      "Here are your first orders."
+    ],
+    [
+      4.8,
+      8.9,
+      "Your area of operations\nis Earth orbit."
+    ],
+    [
+      9,
+      13.7,
+      "Destroy the enemy forces\nthreatening our supply routes."
+    ],
+    [
+      13.7,
+      17.1,
+      "Secure control of the sector."
+    ],
+    [
+      17.1,
+      18.7,
+      "Dismissed."
+    ]
+  ],
+  "BRI_STG2E": [
+    [
+      0.8,
+      5.8,
+      "Your next mission is at Side 4."
+    ],
+    [
+      5.9,
+      9.6,
+      "A supply convoy was on its way\nto support our main fleet."
+    ],
+    [
+      9.6,
+      14.6,
+      "An enemy fleet appears to have\nintercepted it near Side 4."
+    ],
+    [
+      14.8,
+      18.4,
+      "Proceed to Side 4"
+    ],
+    [
+      18.4,
+      22.3,
+      "and escort our transports."
+    ]
+  ],
+  "BRI_STG2Z": [
+    [
+      0.8,
+      6.8,
+      "This operation takes place at Side 5."
+    ],
+    [
+      7.4,
+      11.5,
+      "We've spotted a Federation fleet there."
+    ],
+    [
+      11.6,
+      16.9,
+      "Intelligence reports they're testing\na new weapon."
+    ],
+    [
+      17,
+      20.6,
+      "I want you to destroy that fleet."
+    ],
+    [
+      20.6,
+      22.8,
+      "Good luck."
+    ]
+  ],
+  "BRI_STG3E": [
+    [
+      1,
+      6.8,
+      "The assault on Solomon\nis about to begin."
+    ],
+    [
+      7,
+      11.9,
+      "But an enemy detachment\nhas caught wind of our plans."
+    ],
+    [
+      12,
+      15.5,
+      "Reports say they've launched\na reconnaissance in force."
+    ],
+    [
+      15.5,
+      18.9,
+      "Take up positions around Side 1"
+    ],
+    [
+      18.9,
+      23,
+      "and guard the perimeter\nof Admiral Tianem's fleet."
+    ],
+    [
+      23,
+      27.7,
+      "Stop the enemy from breaking through\nto our main force."
+    ]
+  ],
+  "BRI_STG4E": [
+    [
+      0.8,
+      5.1,
+      "This war is nearing its end."
+    ],
+    [
+      5.2,
+      11.5,
+      "Take up positions between\nA Baoa Qu and the Moon."
+    ],
+    [
+      11.6,
+      14.3,
+      "Depending on how the battle goes,"
+    ],
+    [
+      14.3,
+      18.6,
+      "some Zeon fleets may try\nto escape from Granada."
+    ],
+    [
+      18.6,
+      21.6,
+      "Cut off their retreat."
+    ],
+    [
+      21.6,
+      25.8,
+      "Don't let them take their\nremaining supplies with them."
+    ],
+    [
+      26.4,
+      29.9,
+      "Finish them here."
+    ]
+  ],
+  "BRI_STG4Z": [
+    [
+      1,
+      6.6,
+      "Your area of operations\nis the space around Side 6."
+    ],
+    [
+      6.7,
+      11.4,
+      "One of our transport fleets\nwill pass through this sector."
+    ],
+    [
+      11.4,
+      15.2,
+      "To reach its destination,"
+    ],
+    [
+      15.2,
+      19,
+      "it must break through\nFederation-controlled space."
+    ],
+    [
+      19,
+      22.1,
+      "Your mission is to escort the convoy"
+    ],
+    [
+      22.1,
+      26.7,
+      "and see it safely to Side 6."
+    ]
+  ],
+  "BRI_STG6Z": [
+    [
+      2.6,
+      8.2,
+      "I'm sending you into lunar orbit."
+    ],
+    [
+      8.2,
+      11.5,
+      "A Federation reconnaissance force"
+    ],
+    [
+      11.5,
+      14.4,
+      "has broken through our patrols."
+    ],
+    [
+      14.4,
+      19.4,
+      "Their target is most likely Granada."
+    ],
+    [
+      19.4,
+      22.1,
+      "Intercept that fleet."
+    ],
+    [
+      22.1,
+      25.8,
+      "Keep their intel from reaching\nthe Federation."
+    ]
+  ],
+  "BRI_STG7Z": [
+    [
+      1,
+      6.8,
+      "This operation takes place at Side 5."
+    ],
+    [
+      6.9,
+      10.1,
+      "One of our fleets there"
+    ],
+    [
+      10.1,
+      13.8,
+      "ran into a powerful\nFederation task force."
+    ],
+    [
+      13.8,
+      16.5,
+      "It appears we took heavy losses."
+    ],
+    [
+      16.5,
+      20.7,
+      "The survivors are hiding\nin a shoal zone."
+    ],
+    [
+      20.7,
+      23.7,
+      "Their ships are dead in space."
+    ],
+    [
+      24.5,
+      27.9,
+      "Take command of a transport fleet"
+    ],
+    [
+      27.9,
+      30.4,
+      "and make for Side 5 at once."
+    ],
+    [
+      30.4,
+      33.4,
+      "Locate the survivors."
+    ],
+    [
+      33.4,
+      35.9,
+      "Dock with them and take them aboard."
+    ],
+    [
+      35.9,
+      38.3,
+      "Get them out of the combat zone."
+    ]
+  ],
+  "BRI_STG8Z": [
+    [
+      0.8,
+      5.1,
+      "You'll operate on Solomon's perimeter,"
+    ],
+    [
+      5.1,
+      9.2,
+      "along the route to Granada."
+    ],
+    [
+      9.3,
+      12.5,
+      "Reinforcements from Granada\nare already running late."
+    ],
+    [
+      12.5,
+      15,
+      "We need them at Solomon now."
+    ],
+    [
+      15,
+      19,
+      "We cannot let the enemy seize\nthe route between the two bases."
+    ],
+    [
+      19,
+      22.2,
+      "Your part in the defense of Solomon"
+    ],
+    [
+      22.2,
+      25.2,
+      "is to hold that route at all costs."
+    ],
+    [
+      25.2,
+      29.9,
+      "Destroy every Federation unit\nthat enters the sector."
+    ]
+  ],
+  "BRI_STG3Z": [
+    [
+      1.7,
+      6.5,
+      "This time you're going to Side 2."
+    ],
+    [
+      6.5,
+      9.7,
+      "Our scouts in the area have spotted"
+    ],
+    [
+      9.7,
+      13.2,
+      "a Federation unit conducting\nmobile suit trials."
+    ],
+    [
+      13.2,
+      17.5,
+      "Your mission is to find the task force"
+    ],
+    [
+      17.5,
+      21.4,
+      "operating those suits and destroy it."
+    ],
+    [
+      21.4,
+      25.9,
+      "You can ignore their support fleet."
+    ],
+    [
+      26.5,
+      29.7,
+      "Make sure you destroy the suits"
+    ],
+    [
+      29.7,
+      32.8,
+      "and gather all the intel you can."
+    ]
+  ],
+  "BRI_STG5Z": [
+    [
+      1.7,
+      7.7,
+      "Your area of operations\nis Earth orbit, above Odessa."
+    ],
+    [
+      7.7,
+      10.8,
+      "I'm afraid our forces in Odessa"
+    ],
+    [
+      10.8,
+      13.8,
+      "are pulling back into space."
+    ],
+    [
+      13.8,
+      17.7,
+      "HLVs will carry personnel\nand supplies into orbit."
+    ],
+    [
+      17.7,
+      22,
+      "We can count on the Federation\nto attack."
+    ],
+    [
+      22,
+      27,
+      "Your mission is to defend the HLVs."
+    ],
+    [
+      27.5,
+      30.7,
+      "I'm also giving you command\nof a Papua fleet."
+    ],
+    [
+      30.7,
+      35.1,
+      "Dock with the HLVs\nand transfer the supplies."
+    ],
+    [
+      35.2,
+      39.9,
+      "Then oversee the withdrawal."
+    ]
+  ],
+  "BRI_STG9Z": [
+    [
+      1,
+      6.8,
+      "This operation takes place\nin lunar orbit."
+    ],
+    [
+      6.8,
+      11.5,
+      "It's clear we're losing the war."
+    ],
+    [
+      11.5,
+      14.2,
+      "A transport fleet is evacuating"
+    ],
+    [
+      14.2,
+      16.9,
+      "our remaining forces from Granada."
+    ],
+    [
+      16.9,
+      20.3,
+      "Expect fierce Federation opposition."
+    ],
+    [
+      20.3,
+      24.8,
+      "Your mission is to escort the convoy."
+    ],
+    [
+      24.8,
+      28.4,
+      "We'll need these troops to carry on"
+    ],
+    [
+      28.4,
+      31,
+      "a guerrilla campaign after the war."
+    ],
+    [
+      31,
+      33.9,
+      "Get as many out as you can."
+    ]
+  ],
+  "STAFF": [
+    [
+      24,
+      178,
+      192,
+      "Barlum Tribal   /   Iemasa Kayumi"
+    ],
+    [
+      24,
+      214,
+      228,
+      "Nord Wrangell   /   Ryunosuke Obayashi"
+    ],
+    [
+      24,
+      251,
+      265,
+      "Neddy Aerja   /   Satsuki Yukino"
+    ],
+    [
+      24,
+      287,
+      301,
+      "Lisa Pliskin   /   Yuki Masuda"
+    ],
+    [
+      24,
+      735,
+      746,
+      "Executive Producer"
+    ],
+    [
+      24,
+      791,
+      802,
+      "Chief Producer"
+    ],
+    [
+      24,
+      848,
+      859,
+      "Producer"
+    ],
+    [
+      46,
+      122,
+      133,
+      "Director"
+    ],
+    [
+      46,
+      191,
+      202,
+      "Battle Mode Design"
+    ],
+    [
+      46,
+      272,
+      283,
+      "Map Mode Design"
+    ],
+    [
+      46,
+      368,
+      379,
+      "Game Design Support"
+    ],
+    [
+      46,
+      428,
+      439,
+      "Additional Game Design"
+    ],
+    [
+      46,
+      497,
+      509,
+      "Programming Director"
+    ],
+    [
+      46,
+      513,
+      523,
+      "Original Game Concept"
+    ],
+    [
+      46,
+      570,
+      581,
+      "Programming"
+    ],
+    [
+      46,
+      701,
+      712,
+      "3D Models and Textures"
+    ],
+    [
+      46,
+      713,
+      724,
+      "Opening Cinematic"
+    ],
+    [
+      46,
+      765,
+      776,
+      "Mobile Suit Animation"
+    ],
+    [
+      46,
+      777,
+      788,
+      "Prologues and Epilogues"
+    ],
+    [
+      46,
+      789,
+      800,
+      "Pilot Design"
+    ],
+    [
+      46,
+      849,
+      859,
+      "2D Graphics"
+    ],
+    [
+      46,
+      967,
+      978,
+      "Additional 2D Graphics"
+    ],
+    [
+      46,
+      1047,
+      1058,
+      "Scenario Support"
+    ],
+    [
+      46,
+      1062,
+      1077,
+      "Studio Orphee"
+    ],
+    [
+      68,
+      59,
+      70,
+      "Music"
+    ],
+    [
+      68,
+      74,
+      89,
+      "SuperSweep"
+    ],
+    [
+      68,
+      113,
+      124,
+      "Sound Effects"
+    ],
+    [
+      68,
+      268,
+      279,
+      "Production"
+    ],
+    [
+      68,
+      290,
+      304,
+      "BEC"
+    ],
+    [
+      68,
+      704,
+      716,
+      "Original Character Design"
+    ],
+    [
+      68,
+      765,
+      776,
+      "Character Portraits"
+    ],
+    [
+      68,
+      777,
+      789,
+      "Animation Director"
+    ],
+    [
+      68,
+      892,
+      903,
+      "Key Animation"
+    ],
+    [
+      68,
+      935,
+      946,
+      "In-Between Animation Check"
+    ],
+    [
+      68,
+      1000,
+      1012,
+      "In-Between Animation"
+    ],
+    [
+      68,
+      1060,
+      1071,
+      "Color Design"
+    ],
+    [
+      68,
+      1141,
+      1152,
+      "Production Coordinator"
+    ],
+    [
+      90,
+      57,
+      68,
+      "Squad Emblem Design"
+    ],
+    [
+      90,
+      255,
+      266,
+      "Additional Emblem Design"
+    ],
+    [
+      90,
+      422,
+      433,
+      "Production"
+    ],
+    [
+      90,
+      446,
+      461,
+      "Sunrise"
+    ],
+    [
+      90,
+      917,
+      929,
+      "Audio Production"
+    ],
+    [
+      90,
+      933,
+      947,
+      "Audio Planning U"
+    ],
+    [
+      90,
+      977,
+      988,
+      "Sound Director"
+    ],
+    [
+      90,
+      1038,
+      1049,
+      "Production Management"
+    ],
+    [
+      90,
+      1143,
+      1155,
+      "Recording Studio"
+    ],
+    [
+      90,
+      1159,
+      1173,
+      "APU Studio"
+    ],
+    [
+      90,
+      1196,
+      1208,
+      "Mixing"
+    ],
+    [
+      112,
+      15,
+      26,
+      "Assistant Mixer"
+    ],
+    [
+      112,
+      68,
+      80,
+      "Sound Effects"
+    ],
+    [
+      112,
+      101,
+      110,
+      "Fizz Sound Creation"
+    ],
+    [
+      112,
+      298,
+      310,
+      "Trial Participants"
+    ],
+    [
+      150,
+      367,
+      379,
+      "And to everyone else who took part,"
+    ],
+    [
+      150,
+      388,
+      400,
+      "thank you!"
+    ],
+    [
+      150,
+      617,
+      628,
+      "Publicity Producers"
+    ],
+    [
+      150,
+      662,
+      673,
+      "Assistant Producer"
+    ],
+    [
+      150,
+      706,
+      717,
+      "Cover Design"
+    ],
+    [
+      150,
+      797,
+      807,
+      "Special Thanks"
+    ],
+    [
+      174,
+      40,
+      51,
+      "Production"
+    ],
+    [
+      174,
+      64,
+      78,
+      "Bandai"
+    ]
+  ]
+}

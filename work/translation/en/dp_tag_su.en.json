@@ -1,0 +1,212 @@
+{
+  "0": [
+    [
+      0,
+      0,
+      226,
+      28,
+      "Network Setup",
+      "passport"
+    ],
+    [
+      0,
+      30,
+      220,
+      28,
+      "Outside Line Prefix",
+      "passport"
+    ],
+    [
+      0,
+      60,
+      164,
+      28,
+      "Advanced",
+      "passport"
+    ],
+    [
+      0,
+      90,
+      502,
+      28,
+      "Before You Begin (For Parents)",
+      "passport"
+    ],
+    [
+      0,
+      120,
+      248,
+      28,
+      "Clear Network Settings",
+      "passport"
+    ],
+    [
+      0,
+      150,
+      304,
+      28,
+      "Sega ISP Registration",
+      "passport"
+    ],
+    [
+      0,
+      180,
+      236,
+      28,
+      "Name and Pronunciation",
+      "passport"
+    ],
+    [
+      0,
+      210,
+      168,
+      28,
+      "Postal Code",
+      "passport"
+    ],
+    [
+      0,
+      240,
+      234,
+      28,
+      "Account Choices",
+      "passport"
+    ],
+    [
+      0,
+      270,
+      272,
+      28,
+      "Sega ISP Registration",
+      "passport"
+    ],
+    [
+      0,
+      300,
+      386,
+      28,
+      "Sega ISP Access Point",
+      "passport"
+    ],
+    [
+      0,
+      330,
+      378,
+      28,
+      "Sega ISP Network Details",
+      "passport"
+    ],
+    [
+      0,
+      360,
+      442,
+      28,
+      "Save Sega ISP Settings",
+      "passport"
+    ],
+    [
+      0,
+      390,
+      374,
+      28,
+      "Custom ISP Access Point",
+      "passport"
+    ],
+    [
+      0,
+      420,
+      376,
+      28,
+      "Custom ISP Details",
+      "passport"
+    ],
+    [
+      0,
+      450,
+      372,
+      28,
+      "Save Custom ISP Settings",
+      "passport"
+    ],
+    [
+      0,
+      480,
+      230,
+      28,
+      "Network Setup 3",
+      "passport"
+    ],
+    [
+      230,
+      0,
+      146,
+      28,
+      "Modem Setup",
+      "passport"
+    ],
+    [
+      222,
+      30,
+      244,
+      28,
+      "Local Area Code",
+      "passport"
+    ],
+    [
+      166,
+      60,
+      174,
+      28,
+      "Terms of Use",
+      "passport"
+    ],
+    [
+      306,
+      150,
+      170,
+      28,
+      "Phone Number",
+      "passport"
+    ],
+    [
+      238,
+      180,
+      220,
+      28,
+      "Birthday and Sex",
+      "passport"
+    ],
+    [
+      170,
+      210,
+      206,
+      28,
+      "Street Address",
+      "passport"
+    ],
+    [
+      236,
+      240,
+      236,
+      28,
+      "Clear Settings",
+      "passport"
+    ],
+    [
+      274,
+      270,
+      238,
+      28,
+      "Choose ISP",
+      "passport"
+    ],
+    [
+      246,
+      480,
+      264,
+      28,
+      "Check Registration",
+      "passport"
+    ]
+  ]
+}

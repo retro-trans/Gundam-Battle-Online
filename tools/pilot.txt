@@ -1,0 +1,22 @@
+advance 360
+press A 4
+advance 135
+shot
+advance 345
+shot
+press START 4
+advance 55
+shot
+press A 4
+advance 40
+press A 4
+advance 50
+press A 4
+advance 160
+shot
+press A 4
+advance 40
+shot
+read32 0x8c404584
+save 2
+quit

@@ -1,0 +1,24 @@
+load 1
+advance 20
+press UP 4
+advance 15
+press UP 4
+advance 15
+press UP 4
+advance 15
+press A 4
+advance 30
+press X 4
+advance 65
+shot
+press X 4
+advance 65
+shot
+press X 4
+advance 65
+shot
+press X 4
+advance 100
+shot
+save 7
+quit

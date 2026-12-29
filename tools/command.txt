@@ -1,0 +1,15 @@
+load 3
+advance 30
+press B 4
+advance 50
+press X 4
+advance 80
+shot
+press Y 4
+advance 80
+shot
+press START 4
+advance 60
+shot
+save 4
+quit

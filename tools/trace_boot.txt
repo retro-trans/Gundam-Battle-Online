@@ -1,0 +1,8 @@
+advance 250
+break 0x8c014d28
+continue 240
+regs
+clear
+advance 60
+shot
+quit

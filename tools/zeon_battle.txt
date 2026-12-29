@@ -1,0 +1,253 @@
+advance 360
+press A 4
+advance 480
+press START 4
+advance 55
+press A 4
+advance 60
+press DOWN 4
+advance 12
+shot
+press A 4
+advance 100
+shot
+press A 4
+advance 60
+shot
+press A 4
+advance 90
+shot
+press A 4
+advance 140
+shot
+advance 45
+press A 4
+advance 200
+press START 4
+advance 360
+press START 4
+advance 220
+shot
+press A 4
+advance 260
+shot
+press A 4
+advance 155
+shot
+press A 4
+advance 120
+shot
+press A 4
+advance 80
+shot
+press A 4
+advance 40
+shot
+advance 20
+press UP 4
+advance 15
+press UP 4
+advance 15
+press UP 4
+advance 15
+press A 4
+advance 30
+press X 4
+advance 65
+shot
+press X 4
+advance 65
+shot
+press X 4
+advance 65
+shot
+press X 4
+advance 100
+shot
+advance 20
+press A 4
+advance 20
+press A 4
+advance 20
+press RIGHT 4
+advance 15
+press UP 4
+advance 15
+press UP 4
+advance 15
+press UP 4
+advance 15
+shot
+press A 4
+advance 20
+press X 4
+advance 90
+shot
+press X 4
+advance 90
+shot
+press X 4
+advance 90
+shot
+advance 20
+press A 4
+advance 20
+shot
+press A 4
+advance 15
+shot
+press UP 4
+advance 15
+press UP 4
+advance 15
+shot
+press A 4
+advance 40
+shot
+press X 4
+advance 80
+shot
+advance 20
+press A 4
+advance 20
+press A 4
+advance 15
+press UP 4
+advance 15
+press UP 4
+advance 15
+press A 4
+advance 30
+press X 4
+advance 80
+shot
+press X 4
+advance 80
+shot
+press X 4
+advance 100
+shot
+advance 20
+press A 4
+advance 20
+press A 4
+advance 15
+press UP 4
+advance 15
+press RIGHT 4
+advance 15
+press A 4
+advance 30
+press X 4
+advance 80
+shot
+press X 4
+advance 80
+shot
+press X 4
+advance 100
+shot
+advance 20
+press A 4
+advance 20
+press A 4
+advance 15
+press UP 4
+advance 15
+press UP 4
+advance 15
+press A 4
+advance 30
+press X 4
+advance 80
+shot
+press X 4
+advance 80
+shot
+press X 4
+advance 100
+shot
+advance 20
+press A 4
+advance 20
+press A 4
+advance 15
+press UP 4
+advance 15
+press UP 4
+advance 15
+press A 4
+advance 30
+press X 4
+advance 80
+shot
+press X 4
+advance 80
+shot
+press X 4
+advance 100
+shot
+advance 20
+press A 4
+advance 20
+press A 4
+advance 15
+press UP 4
+advance 15
+press UP 4
+advance 15
+press A 4
+advance 30
+press X 4
+advance 80
+shot
+press X 4
+advance 80
+shot
+press X 4
+advance 100
+shot
+advance 20
+press A 4
+advance 20
+press A 4
+advance 15
+press LEFT 4
+advance 15
+press UP 4
+advance 15
+press A 4
+advance 30
+press X 4
+advance 80
+shot
+press X 4
+advance 80
+shot
+press X 4
+advance 100
+shot
+advance 140
+shot
+press A 4
+advance 90
+shot
+press A 4
+advance 120
+shot
+press A 4
+advance 180
+shot
+advance 200
+shot
+press A 4
+advance 100
+shot
+press A 4
+advance 120
+shot
+press A 4
+advance 100
+shot
+save 2
+quit

@@ -1,0 +1,11 @@
+load 5
+advance 90
+shot
+press A 4
+advance 120
+shot
+press A 4
+advance 120
+shot
+save 6
+quit
