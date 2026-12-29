@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0 - 2026-12-29
+- First public English patch for the Japanese Dreamcast disc T13304M V1.006. Retains the translated files and font fixes tested in 0.1.24.
+- Package the full DCP with disc and file verification metadata for Retro Trans Automatic. The developer build produces the underlying file deltas. Release packaging adds the verified metadata to the ZIP comment.
+
 ## 0.1.24 - 2026-12-29
 - Restored the alert color lookup after calculating each glyph width. Verified the warning, unit list and command panel in a muted headless Zeon Stage 1 replay.
 - Added tools/check_battle_font.py for command, scout and alert line widths. See work/playtests/gbo-font-20261229-1029 for the before and after screenshots.

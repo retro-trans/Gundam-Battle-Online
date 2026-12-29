@@ -8,15 +8,17 @@ Help proofread dialogue, check unit names or play through the Federation and Zeo
 
 ## Play it
 
-**No patch has been published yet.** The 0.1.24 development build covers campaign and battle text, menus, movie captions, credits, lobby and Dream Passport screens. You can build it locally from your own disc.
+[Download the English patch v0.8.0](https://github.com/retro-trans/Gundam-Battle-Online/releases/tag/v0.8.0). This first release covers campaign and battle text, menus, movie captions, credits, lobby and Dream Passport screens.
 
 ### Apply
 
-| Clean source | Local patch filename |
-| --- | --- |
-| Japan, T13304M V1.006, five BIN tracks and one CUE | `GBO-English-0.1.24.dcp` |
+Open [Retro Trans for Windows](https://github.com/retro-trans/retro-trans-tools/releases/tag/v0.5.30), select **Automatic**, refresh the catalog and browse to the original CUE. Keep all five BIN tracks beside it. Choose **Latest**, select **GDI**, choose a new output folder and click **Patch**. Boot the new GDI in Flycast.
 
-Place the unpacked BIN/CUE set in `work/output/`. Use the [build guide](docs/editing.md) to check the five [track SHA-1 values](docs/coverage.md#source) and create the DCP. From the project root, run `python tools/test_disc.py` to apply it. Start the **new CUE path printed by the command** in Flycast. The original tracks stay intact.
+| Clean source | Full patch |
+| --- | --- |
+| Japan, T13304M V1.006, five BIN tracks and one CUE | [GBO-English-0.8.0.dcp](https://github.com/retro-trans/Gundam-Battle-Online/releases/download/v0.8.0/GBO-English-0.8.0.dcp) |
+
+For manual installation, use the **DCP** tab with the same original CUE and the downloaded DCP. Choose GDI and a new output folder. The [Automatic manifest](https://github.com/retro-trans/Gundam-Battle-Online/releases/download/v0.8.0/DCP-AUTOMATIC.json) lists the required track sizes and SHA-256 hashes. See the [editing guide](docs/editing.md) for the separate developer workflow.
 
 Back up your VMU first. A Zeon Stage 1 VMU save loaded during the latest test. Start from a cold boot. Compatibility with other saves and older emulator states is unverified.
 
@@ -56,6 +58,6 @@ Supply your own copy of the game. Noncommercial forks, improvements and further 
 
 ## Status
 
-**0.1.24 is a work in progress.** Both campaigns reached Stage 1 in testing. The latest Zeon replay confirmed complete letter strokes, tighter unit names and a clear margin after “Resupply”. Both epilogues were previewed separately through the game decoder. Full campaign clears, live online play and physical Dreamcast playback remain unverified. Human proofreading is still needed.
+**v0.8.0 is the first public build.** It carries forward the tested 0.1.24 translation. Both campaigns reached Stage 1 in testing. The latest Zeon replay confirmed complete letter strokes, tighter unit names and a clear margin after “Resupply”. Both epilogues were previewed separately through the game decoder. Full campaign clears, live online play and physical Dreamcast playback remain unverified. Human proofreading is still needed.
 
 See [translation coverage](docs/coverage.md) and the [changelog](docs/CHANGELOG.md).

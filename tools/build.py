@@ -14,7 +14,7 @@ from disc import WORK, SOURCE, locate, read, track, tree, verify
 from battle_font import alert_metrics, menu_metrics
 from browser import BROWSER_FILES, patch_browser
 
-VERSION = "0.1.24"
+VERSION = "0.8.0"
 BOOT = "1ST_READ.BIN"
 PILOT = "DCNET_PMK.BIN"
 ART = "PMAKE00.PVM"
